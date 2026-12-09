@@ -34,8 +34,9 @@ h2 { font-size: 1.3rem; margin: 3em 0 1em; padding-bottom: .4em; border-bottom: 
 
 .hero { text-align: center; padding: 40px 0 8px; }
 .hero .lamp { width: 120px; margin: 0 auto 8px; image-rendering: pixelated; border-radius: 26px; box-shadow: 0 0 60px rgba(240, 180, 90, .25); }
+.hero .tagline { font-size: clamp(.95rem, 4.2vw, 1.15rem); }
 .hero h1 { font-size: 2.4rem; margin: .3em 0 0; letter-spacing: .2em; }
-.tagline { text-wrap: balance; font-family: var(--serif); font-size: 1.15rem; color: var(--lamp); margin: .4em 0 1em; }
+.tagline { word-break: auto-phrase; font-family: var(--serif); font-size: 1.15rem; color: var(--lamp); margin: .4em 0 1em; }
 .intro { text-wrap: pretty; max-width: 34em; margin: 0 auto 1.6em; color: var(--muted); }
 .btn { display: inline-block; padding: 10px 22px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); text-decoration: none; font-size: .95rem; }
 .btn:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
